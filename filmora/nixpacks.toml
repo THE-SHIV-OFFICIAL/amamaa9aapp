@@ -1,0 +1,3 @@
+# Railway (Nixpacks): install ffmpeg so the "Fix sound" audio converter works.
+[phases.setup]
+nixPkgs = ["...", "ffmpeg"]
